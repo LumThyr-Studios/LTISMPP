@@ -1,0 +1,23 @@
+name: LTISMPP
+version: '${version}'
+main: com.ltigamestudios.mcbind.LTISMPPPlugin
+api-version: '1.21'
+description: Links LTI Game Studios site accounts with Minecraft players - binding codes, online presence sync, and freeze moderation.
+authors:
+  - LTI Game Studios
+
+commands:
+  bind:
+    description: Bind your Minecraft account to your LTI Game Studios account.
+    usage: /bind <code>
+  ltimc:
+    description: LTISMPP admin commands.
+    usage: /ltimc reload
+
+permissions:
+  ltismpp.bind:
+    description: Allow a player to bind their account.
+    default: true
+  ltismpp.admin:
+    description: Allow reloading the plugin configuration.
+    default: op
