@@ -1,7 +1,0 @@
-build/
-.gradle/
-run/
-run-data/
-.idea/
-*.iml
-out/
